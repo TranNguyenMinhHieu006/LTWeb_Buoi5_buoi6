@@ -1,4 +1,4 @@
-- Trang album/download: http://localhost:8080/
-- Giỏ hang cu: http://localhost:8080/index.html
-- Email List: http://localhost:8080/email/
-- Danh sach san pham bang JSTL: http://localhost:8080/loadProducts
+- Trang album/download (Ex 7-1, 7-2, 9-1): http://localhost:8080/Email/
+- Giỏ hàng (Ex 7-3): http://localhost:8080/Email/index.html
+- Email List (Ex 8-1): http://localhost:8080/Email/email/
+- Danh sách sản phẩm theo JSTL (Ex 9-2): http://localhost:8080/Email/loadProducts
