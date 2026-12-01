@@ -1,0 +1,4 @@
+- Trang album/download: http://localhost:8080/
+- Giỏ hang cu: http://localhost:8080/index.html
+- Email List: http://localhost:8080/email/
+- Danh sach san pham bang JSTL: http://localhost:8080/loadProducts
